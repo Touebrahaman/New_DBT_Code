@@ -1,0 +1,158 @@
+[0m17:51:18.671488 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002D3B3FEA090>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002D3B5B9D940>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002D3B6D04380>]}
+
+
+============================== 17:51:18.703770 | 7d693a1b-92f5-4b79-b050-3e18929d858c ==============================
+[0m17:51:18.703770 [info ] [MainThread]: Running with dbt=1.11.12
+[0m17:51:18.703860 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\smtr6\\.dbt', 'invocation_command': 'dbt init my_databricks_project', 'use_colors': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m17:51:18.762108 [info ] [MainThread]: Creating dbt configuration folder at C:\Users\smtr6\.dbt
+[0m17:51:18.764641 [debug] [MainThread]: Starter project path: C:\Users\smtr6\OneDrive\Desktop\All Documents\Data Engineering\DBT_PRACTICE\dbt-env\Lib\site-packages\dbt\include\starter_project
+[0m17:51:18.810089 [info ] [MainThread]: 
+Your new dbt project "my_databricks_project" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m17:51:18.810089 [info ] [MainThread]: Setting up your profile.
+[0m17:51:27.799981 [debug] [MainThread]: Spark adapter: Setting pyhive.hive logging to ERROR
+[0m17:51:27.799981 [debug] [MainThread]: Spark adapter: Setting thrift.transport logging to ERROR
+[0m17:51:27.799981 [debug] [MainThread]: Spark adapter: Setting thrift.protocol logging to ERROR
+[0m17:53:28.794952 [error] [MainThread]: Encountered an error:
+
+[0m17:53:28.810019 [error] [MainThread]: Traceback (most recent call last):
+  File "C:\Users\smtr6\OneDrive\Desktop\All Documents\Data Engineering\DBT_PRACTICE\dbt-env\Lib\site-packages\dbt\cli\requires.py", line 182, in wrapper
+    result, success = func(*args, **kwargs)
+                      ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\smtr6\OneDrive\Desktop\All Documents\Data Engineering\DBT_PRACTICE\dbt-env\Lib\site-packages\dbt\cli\requires.py", line 128, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\smtr6\OneDrive\Desktop\All Documents\Data Engineering\DBT_PRACTICE\dbt-env\Lib\site-packages\dbt\cli\main.py", line 488, in init
+    results = task.run()
+              ^^^^^^^^^^
+  File "C:\Users\smtr6\OneDrive\Desktop\All Documents\Data Engineering\DBT_PRACTICE\dbt-env\Lib\site-packages\dbt\task\init.py", line 346, in run
+    self.setup_profile(profile_name)
+  File "C:\Users\smtr6\OneDrive\Desktop\All Documents\Data Engineering\DBT_PRACTICE\dbt-env\Lib\site-packages\dbt\task\init.py", line 262, in setup_profile
+    self.create_profile_from_target(adapter, profile_name=profile_name)
+  File "C:\Users\smtr6\OneDrive\Desktop\All Documents\Data Engineering\DBT_PRACTICE\dbt-env\Lib\site-packages\dbt\task\init.py", line 179, in create_profile_from_target
+    self.create_profile_from_profile_template(profile_template, profile_name)
+  File "C:\Users\smtr6\OneDrive\Desktop\All Documents\Data Engineering\DBT_PRACTICE\dbt-env\Lib\site-packages\dbt\task\init.py", line 163, in create_profile_from_profile_template
+    target = self.generate_target_from_input(prompts, initial_target)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\smtr6\OneDrive\Desktop\All Documents\Data Engineering\DBT_PRACTICE\dbt-env\Lib\site-packages\dbt\task\init.py", line 113, in generate_target_from_input
+    numeric_choice = click.prompt(prompt_msg, type=click.INT)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\smtr6\OneDrive\Desktop\All Documents\Data Engineering\DBT_PRACTICE\dbt-env\Lib\site-packages\click\termui.py", line 218, in prompt
+    value = prompt_func(prompt)
+            ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\smtr6\OneDrive\Desktop\All Documents\Data Engineering\DBT_PRACTICE\dbt-env\Lib\site-packages\click\termui.py", line 201, in prompt_func
+    raise Abort() from None
+click.exceptions.Abort
+
+[0m17:53:28.820119 [debug] [MainThread]: Command `dbt init` failed at 17:53:28.820119 after 130.34 seconds
+[0m17:53:28.822852 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002D3B68A6930>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002D3CA7FBCE0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002D3CA3109E0>]}
+[0m17:53:28.826318 [debug] [MainThread]: Flushing usage events
+[0m17:53:30.355231 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m17:55:15.809066 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002DA9E0B2E40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002DAA1A34110>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002DAA1A34080>]}
+
+
+============================== 17:55:15.821681 | 6f682cc6-f8e3-4a55-b240-88479910c9be ==============================
+[0m17:55:15.821681 [info ] [MainThread]: Running with dbt=1.11.12
+[0m17:55:15.823350 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\smtr6\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'invocation_command': 'dbt debug', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m17:55:15.891413 [info ] [MainThread]: dbt version: 1.11.12
+[0m17:55:15.891413 [info ] [MainThread]: python version: 3.12.10
+[0m17:55:15.891413 [info ] [MainThread]: python path: C:\Users\smtr6\OneDrive\Desktop\All Documents\Data Engineering\DBT_PRACTICE\dbt-env\Scripts\python.exe
+[0m17:55:15.891413 [info ] [MainThread]: os info: Windows-11-10.0.22631-SP0
+[0m17:55:15.897427 [info ] [MainThread]: Using profiles dir at C:\Users\smtr6\.dbt
+[0m17:55:15.898691 [info ] [MainThread]: Using profiles.yml file at C:\Users\smtr6\.dbt\profiles.yml
+[0m17:55:15.899920 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\smtr6\OneDrive\Desktop\All Documents\Data Engineering\DBT_PRACTICE\dbt_project.yml
+[0m17:55:15.901580 [info ] [MainThread]: Configuration:
+[0m17:55:15.901580 [info ] [MainThread]:   profiles.yml file [[31mERROR not found[0m]
+[0m17:55:15.901580 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m17:55:15.903669 [info ] [MainThread]: Required dependencies:
+[0m17:55:15.905393 [debug] [MainThread]: Executing "git --help"
+[0m17:55:15.914964 [info ] [MainThread]:  - git [[31mERROR[0m]
+
+[0m17:55:15.915398 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m17:55:15.916690 [info ] [MainThread]: [31m3 checks failed:[0m
+[0m17:55:15.917762 [info ] [MainThread]: dbt looked for a profiles.yml file in C:\Users\smtr6\.dbt\profiles.yml, but did
+not find one. For more information on configuring your profile, consult the
+documentation:
+
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m17:55:15.918917 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\Users\smtr6\OneDrive\Desktop\All Documents\Data Engineering\DBT_PRACTICE\dbt_project.yml> not found
+
+[0m17:55:15.921226 [info ] [MainThread]: Error from git --help: Could not find command, ensure it is in the user's PATH and that the user has permissions to run it: "git"
+
+[0m17:55:15.921226 [debug] [MainThread]: Command `dbt debug` failed at 17:55:15.921226 after 0.43 seconds
+[0m17:55:15.921226 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002DAA1F4D160>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002DAA1A34110>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002DAA3098DA0>]}
+[0m17:55:15.921226 [debug] [MainThread]: Flushing usage events
+[0m17:55:17.186270 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m18:01:17.673504 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002489717F650>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024893C1C860>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002489706FAD0>]}
+
+
+============================== 18:01:17.680185 | 40d999a3-d659-4ee3-b358-e47bc77b0514 ==============================
+[0m18:01:17.680185 [info ] [MainThread]: Running with dbt=1.11.12
+[0m18:01:17.680185 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\smtr6\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'use_colors': 'True', 'invocation_command': 'dbt debug', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m18:01:17.727164 [info ] [MainThread]: dbt version: 1.11.12
+[0m18:01:17.727164 [info ] [MainThread]: python version: 3.12.10
+[0m18:01:17.728302 [info ] [MainThread]: python path: C:\Users\smtr6\OneDrive\Desktop\All Documents\Data Engineering\DBT_PRACTICE\dbt-env\Scripts\python.exe
+[0m18:01:17.729378 [info ] [MainThread]: os info: Windows-11-10.0.22631-SP0
+[0m18:01:19.046004 [debug] [MainThread]: Spark adapter: Setting pyhive.hive logging to ERROR
+[0m18:01:19.046004 [debug] [MainThread]: Spark adapter: Setting thrift.transport logging to ERROR
+[0m18:01:19.046550 [debug] [MainThread]: Spark adapter: Setting thrift.protocol logging to ERROR
+[0m18:01:20.027351 [info ] [MainThread]: Using profiles dir at C:\Users\smtr6\.dbt
+[0m18:01:20.027351 [info ] [MainThread]: Using profiles.yml file at C:\Users\smtr6\.dbt\profiles.yml
+[0m18:01:20.027351 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\smtr6\OneDrive\Desktop\All Documents\Data Engineering\DBT_PRACTICE\dbt_project.yml
+[0m18:01:20.031977 [info ] [MainThread]: adapter type: databricks
+[0m18:01:20.031977 [info ] [MainThread]: adapter version: 1.12.2
+[0m18:01:20.037341 [info ] [MainThread]: Configuration:
+[0m18:01:20.037341 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m18:01:20.041157 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m18:01:20.042349 [info ] [MainThread]: Required dependencies:
+[0m18:01:20.043333 [debug] [MainThread]: Executing "git --help"
+[0m18:01:20.050101 [info ] [MainThread]:  - git [[31mERROR[0m]
+
+[0m18:01:20.050637 [info ] [MainThread]: Connection:
+[0m18:01:20.050637 [info ] [MainThread]:   host: dbc-480fc8f8-4f2d.cloud.databricks.com
+[0m18:01:20.051737 [info ] [MainThread]:   http_path: /sql/1.0/warehouses/5bcd8c0f8c244736
+[0m18:01:20.051737 [info ] [MainThread]:   catalog: hive_metastore
+[0m18:01:20.053247 [info ] [MainThread]:   schema: default
+[0m18:01:20.054255 [info ] [MainThread]: Registered adapter: databricks=1.12.2
+[0m18:01:20.558585 [debug] [MainThread]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=debug) - Creating connection
+[0m18:01:20.558585 [debug] [MainThread]: Acquiring new databricks connection 'debug'
+[0m18:01:21.935997 [info ] [MainThread]: Databricks adapter:   SPOG host (host_type='workspace'): no
+[0m18:01:21.935997 [info ] [MainThread]: Databricks adapter:   workspace_id (from ?o= in http_path): None
+[0m18:01:21.935997 [info ] [MainThread]: Databricks adapter:   databricks-sql-connector version: 4.3.0 (supported)
+[0m18:01:21.935997 [info ] [MainThread]: Databricks adapter:   databricks-sdk version: 0.117.0 (supported)
+[0m18:01:21.935997 [debug] [MainThread]: Using databricks connection "debug"
+[0m18:01:21.935997 [debug] [MainThread]: On debug: select 1 as id
+[0m18:01:21.945012 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m18:01:25.502638 [debug] [MainThread]: Databricks adapter: Connection(session-id=01f17f7f-d920-180b-b069-68122287c75c) - Created
+[0m18:01:38.101682 [debug] [MainThread]: SQL status: OK in 16.160 seconds
+[0m18:01:38.101682 [debug] [MainThread]: Databricks adapter: Cursor(session-id=01f17f7f-d920-180b-b069-68122287c75c, command-id=01f17f7f-d9e9-1600-b9d8-d10ef8565799) - Closing
+[0m18:01:38.559607 [debug] [MainThread]: On debug: Close
+[0m18:01:38.559607 [debug] [MainThread]: Databricks adapter: Connection(session-id=01f17f7f-d920-180b-b069-68122287c75c) - Closing
+[0m18:01:38.826871 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m18:01:38.826871 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m18:01:38.826871 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\Users\smtr6\OneDrive\Desktop\All Documents\Data Engineering\DBT_PRACTICE\dbt_project.yml> not found
+
+[0m18:01:38.826871 [info ] [MainThread]: Error from git --help: Could not find command, ensure it is in the user's PATH and that the user has permissions to run it: "git"
+
+[0m18:01:38.826871 [debug] [MainThread]: Command `dbt debug` failed at 18:01:38.826871 after 21.46 seconds
+[0m18:01:38.826871 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002489717F650>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024896B281A0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024896B280B0>]}
+[0m18:01:38.826871 [debug] [MainThread]: Flushing usage events
+[0m18:01:40.192168 [debug] [MainThread]: An error was encountered while trying to flush usage events
